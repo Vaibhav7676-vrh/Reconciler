@@ -1,0 +1,47 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Python environments
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Temporary files
+*.log
+profile.txt
+
+# Experimental outputs
+matches_optimized.csv
+matches_test.csv
+
+# Keep final submission output
+!matches.csv
+
+
+# Assessment input data
+data/
+
+
+# Experimental outputs
+output/candidates.csv
+output/training_features.csv
+output/blocking_experiments.csv
+
+# Assessment PDF
+problem_A_claude.pdf

@@ -1,0 +1,7 @@
+
+{
+  "expected_precision": 0.9411,
+  "expected_recall": 0.9212,
+  "expected_f1": 0.9310,
+  "how_you_measured": "Evaluated predictions against sample_key.csv, which provides exhaustive ground-truth matches for 2,500 labelled A records. The evaluation produced 1,519 correct predictions, 95 false positives, and 130 missed true pairs. Precision was 0.9411, recall was 0.9212, and F1 was 0.9310. Runtime was measured locally using a single-thread-configured execution of the prediction pipeline. The measured wall-clock time was 76.71 seconds on the development MacBook Air M2. This runtime is a local benchmark and has not yet been independently verified on the evaluation Linux environment."
+}
